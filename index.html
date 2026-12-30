@@ -28,7 +28,7 @@
       <nav class="nav-links" id="navLinks">
         <a href="#about">Hakkımda</a>
         <a href="#skills">Yetenekler</a>
-        <a href="#projects">Projeler</a>
+        <a href="projeler/">Projeler</a>
         <a href="#journey">Eğitim</a>
         <a href="#contact">İletişim</a>
       </nav>
@@ -100,93 +100,45 @@
     <!-- PROJECTS -->
     <section class="dark section" id="projects">
       <div class="wrap">
-        <!-- CHARGE80 -->
-        <p class="label reveal">Yeni proje · Gömülü Sistemler</p>
-        <h2 class="reveal big">Charge80.</h2>
-        <p class="lead reveal">Telefonun şarjını %80'de durduran akıllı şarj kesici. Pil daha uzun yaşasın diye.</p>
-        <div class="product reveal-scale">
-          <img src="assets/charge80-banner.jpg" alt="Charge80 akıllı şarj kesici tanıtım görseli" width="1344" height="756" />
+        <p class="label reveal">Projeler</p>
+        <h2 class="reveal">Elle tutulur işler.<br /><span class="muted">Fikirden prototipe.</span></h2>
+
+        <div class="pcards">
+          <a class="pcard reveal" href="projeler/charge80.html">
+            <div class="pcard-media"><img src="assets/charge80-banner.jpg" alt="Charge80 akıllı şarj kesici" loading="lazy" width="1344" height="756" /></div>
+            <div class="pcard-body">
+              <span class="pcard-tag">Gömülü Sistemler · Açık kaynak</span>
+              <h3>Charge80</h3>
+              <p>Telefonun şarjını %80'de durduran, STM32 tabanlı akıllı şarj kesici.</p>
+              <span class="pcard-more">Detayları gör <span>›</span></span>
+            </div>
+          </a>
+          <a class="pcard reveal" style="--d:.08s" href="projeler/roboayna.html">
+            <div class="pcard-media light"><img src="assets/roboayna.jpg" alt="RoboAyna akıllı ayna" loading="lazy" width="1393" height="679" /></div>
+            <div class="pcard-body">
+              <span class="pcard-tag">Yapay Zeka · Takım projesi</span>
+              <h3>RoboAyna</h3>
+              <p>Sesli komutlarla çalışan, yerel LLM destekli akıllı ayna asistanı.</p>
+              <span class="pcard-more">Detayları gör <span>›</span></span>
+            </div>
+          </a>
         </div>
 
-        <div class="c80-stats">
-          <div class="reveal"><span class="c80-n">%80</span><span class="c80-l">Varsayılan şarj sınırı<br />(%90 ve %100 de seçilebilir)</span></div>
-          <div class="reveal" style="--d:.08s"><span class="c80-n">0,1 mA</span><span class="c80-l">Akım ölçüm<br />çözünürlüğü</span></div>
-          <div class="reveal" style="--d:.16s"><span class="c80-n">2</span><span class="c80-l">Doluluk tespit yöntemi:<br />Bluetooth + akım eğrisi</span></div>
+        <div class="cards small-cards">
+          <article class="card reveal">
+            <span class="card-tag">Gömülü Sistemler · Geliştiriliyor</span>
+            <h3>Focus Guard</h3>
+            <p>Masa başında duruşu ve odaklanmayı destekleyen STM32 tabanlı sistem.</p>
+          </article>
+          <article class="card reveal" style="--d:.08s">
+            <span class="card-tag">Sağlık Teknolojisi · Konsept</span>
+            <h3>Acil Radar</h3>
+            <p>En yakın acil servisleri ve yoğunluk bilgisini gösteren mobil uygulama.</p>
+          </article>
         </div>
 
-        <div class="specs">
-          <div class="spec reveal"><span class="spec-k">Nasıl çalışır</span><p>USB adaptör ile telefon arasına takılır. INA219 ile akım ve gerilimi ölçer; pil hedefe ulaşınca telefonun GND hattındaki IRLZ34N MOSFET'i kapatarak şarjı keser.</p></div>
-          <div class="spec reveal" style="--d:.08s"><span class="spec-k">Akıllı tespit</span><p>Android uygulaması pilin gerçek yüzdesini HC-05 ile gönderir. Bağlantı yoksa CC/CV şarj eğrisindeki akım düşüşünden doluluk tahmin edilir.</p></div>
-          <div class="spec reveal" style="--d:.16s"><span class="spec-k">Uçtan uca üretim</span><p>Breadboard prototipi, tek yüzlü PCB tasarımı ve ütü yöntemiyle üretimi, 3B yazıcıda basılan kutu, OLED arayüz ve aşırı akım/gerilim korumaları.</p></div>
-        </div>
-
-        <div class="gallery">
-          <figure class="reveal"><img src="assets/charge80-cihaz.jpg" alt="Charge80 cihazının bitmiş hali" loading="lazy" width="720" height="960" /><figcaption>Bitmiş cihaz</figcaption></figure>
-          <figure class="reveal" style="--d:.08s"><img src="assets/charge80-ic.jpg" alt="Charge80 kutusunun içi: STM32, INA219 ve PCB" loading="lazy" width="720" height="960" /><figcaption>Kutunun içi: STM32, INA219, PCB</figcaption></figure>
-          <figure class="reveal pcb" style="--d:.16s"><img src="assets/charge80-pcb.jpg" alt="Charge80 PCB yerleşim çizimi" loading="lazy" width="800" height="818" /><figcaption>Tek yüzlü PCB yerleşimi</figcaption></figure>
-        </div>
-
-        <div class="flow reveal" aria-label="Çalışma akışı">
-          <span>USB adaptör</span><i></i><span>INA219 ölçüm</span><i></i><span>STM32F407 karar</span><i></i><span>MOSFET anahtar</span><i></i><span>Telefon</span>
-        </div>
-
-        <div class="product-links reveal">
-          <a href="https://github.com/EminTastemir/akilli-sarj-kesici" target="_blank" rel="noopener" class="btn btn-light">GitHub'da incele</a>
-          <span class="meta">STM32 · C · INA219 · HC-05 · SSD1306 OLED · MIT App Inventor · 3B baskı · Açık kaynak (MIT)</span>
-        </div>
-
-        <!-- ROBOAYNA -->
-        <div class="next-project">
-        <p class="label reveal">Öne çıkan proje · Yapay Zeka</p>
-        <h2 class="reveal big">RoboAyna.</h2>
-        <p class="lead reveal">Yapay zeka destekli akıllı ayna. Sesinle konuş, ayna cevap versin.</p>
-        <div class="product reveal-scale">
-          <img src="assets/roboayna.jpg" alt="RoboAyna akıllı ayna prototipi"  />
-        </div>
-
-        <div class="specs">
-          <div class="spec reveal"><span class="spec-k">Rolüm</span><p>Sensör verilerini işleyen gömülü sistem mimarisini kurguladım, donanım prototipini geliştirdim.</p></div>
-          <div class="spec reveal" style="--d:.08s"><span class="spec-k">Donanım tasarımı</span><p>Fusion 360 ile devre şemaları ve PCB tasarımları. Lansman için 3D render, logo ve animasyonlar.</p></div>
-          <div class="spec reveal" style="--d:.16s"><span class="spec-k">Teknoloji</span><p>Python, Flask, Ollama + Gemma 2B, Edge-TTS, MagicMirror², Raspberry Pi.</p></div>
-        </div>
-
-        <div class="flow reveal" aria-label="Çalışma akışı">
-          <span>Ses</span><i></i><span>Konuşma tanıma</span><i></i><span>Niyet analizi</span><i></i><span>Gemma LLM</span><i></i><span>Seslendirme</span><i></i><span>Ayna</span>
-        </div>
-
-        <div class="product-links reveal">
-          <a href="https://github.com/EminTastemir/roboayna" target="_blank" rel="noopener" class="btn btn-light">GitHub'da incele</a>
-          <a href="https://instagram.com/robozenteam" target="_blank" rel="noopener" class="text-link light">Robozen Team <span>›</span></a>
-          <span class="meta">Şubat – Mayıs 2025 · Takım projesi</span>
-        </div>
-        </div>
-
-        <div class="more">
-          <p class="label reveal">Diğer çalışmalar</p>
-          <div class="cards">
-            <article class="card reveal">
-              <span class="card-tag">Gömülü Sistemler · Geliştiriliyor</span>
-              <h3>Focus Guard</h3>
-              <p>Masa başında duruşu ve odaklanmayı destekleyen, sensörleri ve zamanlayıcıyı birleştiren STM32 tabanlı sistem.</p>
-              <span class="card-stack">STM32 · Sensörler · OLED</span>
-            </article>
-            <article class="card reveal" style="--d:.08s">
-              <span class="card-tag">Sağlık Teknolojisi · Konsept</span>
-              <h3>Acil Radar</h3>
-              <p>En yakın acil servisleri ve anlık yoğunluk bilgisini anlaşılır şekilde gösteren mobil uygulama.</p>
-              <span class="card-stack">Flutter · Harita · Mobil</span>
-            </article>
-          </div>
-        </div>
-
-        <div class="repos-wrap">
-          <div class="repos-head reveal">
-            <p class="label">GitHub</p>
-            <a href="https://github.com/EminTastemir?tab=repositories" target="_blank" rel="noopener" class="text-link light">Tüm depolar <span>›</span></a>
-          </div>
-          <div class="repos" id="repos">
-            <div class="repo sk"></div><div class="repo sk"></div><div class="repo sk"></div>
-          </div>
+        <div class="all-projects reveal">
+          <a href="projeler/" class="btn btn-light">Tüm projeleri gör</a>
         </div>
       </div>
     </section>

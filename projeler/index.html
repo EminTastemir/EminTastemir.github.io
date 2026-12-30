@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeler · Emin Taştemir</title>
+  <meta name="description" content="Muhammed Emin Taştemir'in projeleri: Charge80 akıllı şarj kesici, RoboAyna akıllı ayna ve diğer gömülü sistem çalışmaları." />
+  <meta property="og:title" content="Projeler · Emin Taştemir" />
+  <meta property="og:image" content="https://emintastemir.github.io/assets/charge80-banner.jpg" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Helvetica,Arial' font-weight='700' font-size='28' fill='%23fff'%3EET%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="light-page">
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="../" class="brand">Emin Taştemir</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="../#about">Hakkımda</a>
+        <a href="../#skills">Yetenekler</a>
+        <a href="./" aria-current="page">Projeler</a>
+        <a href="../#journey">Eğitim</a>
+        <a href="../#contact">İletişim</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <a href="../" class="crumb fade-in" style="--d:.05s">‹ Ana sayfa</a>
+        <h1 class="hero-title"><span class="line"><span style="--d:.15s">Projeler.</span></span></h1>
+        <p class="lead fade-in" style="--d:.45s">Gömülü sistemlerden yapay zekaya; tasarladığım, ürettiğim ve geliştirmeye devam ettiğim işler. Detayları görmek için bir projeye tıkla.</p>
+
+        <div class="pcards">
+          <a class="pcard reveal" href="charge80.html">
+            <div class="pcard-media"><img src="../assets/charge80-banner.jpg" alt="Charge80 akıllı şarj kesici" width="1344" height="756" /></div>
+            <div class="pcard-body">
+              <span class="pcard-tag">Gömülü Sistemler · Açık kaynak</span>
+              <h3>Charge80</h3>
+              <p>Telefonun Li-ion pilini %80'de koruyan, STM32 tabanlı akıllı şarj kesici. INA219 ile ölçüm, MOSFET ile kesme, Bluetooth ile gerçek pil yüzdesi.</p>
+              <div class="chips"><span>STM32</span><span>C</span><span>PCB</span><span>Bluetooth</span><span>3B baskı</span></div>
+              <span class="pcard-more">Detayları gör <span>›</span></span>
+            </div>
+          </a>
+          <a class="pcard reveal" style="--d:.08s" href="roboayna.html">
+            <div class="pcard-media light"><img src="../assets/roboayna.jpg" alt="RoboAyna akıllı ayna" width="1393" height="679" /></div>
+            <div class="pcard-body">
+              <span class="pcard-tag">Yapay Zeka · Takım projesi · 2025</span>
+              <h3>RoboAyna</h3>
+              <p>Sesli komutlarla çalışan, yerel LLM destekli akıllı ayna. Konuşma tanıma, Gemma 2B ve metinden sesi tek bir günlük asistanda birleştiriyor.</p>
+              <div class="chips"><span>Python</span><span>Flask</span><span>Ollama</span><span>Raspberry Pi</span><span>Fusion 360</span></div>
+              <span class="pcard-more">Detayları gör <span>›</span></span>
+            </div>
+          </a>
+        </div>
+
+        <p class="label reveal" style="margin-top:100px">Geliştirilen ve planlanan</p>
+        <div class="cards">
+          <article class="card reveal" style="background:var(--light)">
+            <span class="card-tag">Gömülü Sistemler · Geliştiriliyor</span>
+            <h3>Focus Guard</h3>
+            <p style="color:var(--gray-2)">Masa başında duruşu ve odaklanmayı destekleyen, sensörleri ve zamanlayıcıyı birleştiren STM32 tabanlı sistem.</p>
+            <span class="card-stack" style="color:var(--ink)">STM32 · Sensörler · OLED</span>
+          </article>
+          <article class="card reveal" style="background:var(--light); --d:.08s">
+            <span class="card-tag">Sağlık Teknolojisi · Konsept</span>
+            <h3>Acil Radar</h3>
+            <p style="color:var(--gray-2)">En yakın acil servisleri ve anlık yoğunluk bilgisini anlaşılır şekilde gösteren mobil uygulama.</p>
+            <span class="card-stack" style="color:var(--ink)">Flutter · Harita · Mobil</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark section">
+      <div class="wrap">
+        <div class="repos-head reveal">
+          <div>
+            <p class="label">GitHub</p>
+            <h2>Tüm depolar.</h2>
+          </div>
+          <a href="https://github.com/EminTastemir?tab=repositories" target="_blank" rel="noopener" class="text-link light">GitHub profilim <span>›</span></a>
+        </div>
+        <div class="repos" id="repos" style="margin-top:40px">
+          <div class="repo sk"></div><div class="repo sk"></div><div class="repo sk"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Muhammed Emin Taştemir</span>
+      <a href="../">Ana sayfa</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
