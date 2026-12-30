@@ -76,17 +76,17 @@
           <article class="tile reveal">
             <span class="tile-num">01</span>
             <h3>Mikrodenetleyici<br />&amp; Donanım</h3>
-            <p>STM32 · Arduino · Raspberry Pi · PCB Tasarımı · Donanım Prototipleme · Sensör Entegrasyonu</p>
+            <p>STM32 · Arduino · Raspberry Pi · PCB Tasarımı ve Üretimi · I²C / UART · Bluetooth (HC-05) · Sensör Entegrasyonu</p>
           </article>
           <article class="tile reveal" style="--d:.08s">
             <span class="tile-num">02</span>
             <h3>Yazılım<br />&amp; Programlama</h3>
-            <p>Python · Flutter · Flask · Gerçek Zamanlı Veri İşleme · LLM (Ollama) · Git</p>
+            <p>C (STM32CubeIDE) · Python · Flutter · Flask · MIT App Inventor · LLM (Ollama) · Git</p>
           </article>
           <article class="tile reveal" style="--d:.16s">
             <span class="tile-num">03</span>
             <h3>Tasarım<br />&amp; CAD</h3>
-            <p>Fusion 360 · Fusion 360 Electronics · CATIA · Devre Şeması · 3D Render ve Animasyon</p>
+            <p>Fusion 360 · Fusion 360 Electronics · CATIA · Devre Şeması · 3B Baskı · 3D Render ve Animasyon</p>
           </article>
           <article class="tile reveal" style="--d:.24s">
             <span class="tile-num">04</span>
@@ -100,7 +100,44 @@
     <!-- PROJECTS -->
     <section class="dark section" id="projects">
       <div class="wrap">
-        <p class="label reveal">Öne çıkan proje</p>
+        <!-- CHARGE80 -->
+        <p class="label reveal">Yeni proje · Gömülü Sistemler</p>
+        <h2 class="reveal big">Charge80.</h2>
+        <p class="lead reveal">Telefonun şarjını %80'de durduran akıllı şarj kesici. Pil daha uzun yaşasın diye.</p>
+        <div class="product reveal-scale">
+          <img src="assets/charge80-banner.jpg" alt="Charge80 akıllı şarj kesici tanıtım görseli" width="1344" height="756" />
+        </div>
+
+        <div class="c80-stats">
+          <div class="reveal"><span class="c80-n">%80</span><span class="c80-l">Varsayılan şarj sınırı<br />(%90 ve %100 de seçilebilir)</span></div>
+          <div class="reveal" style="--d:.08s"><span class="c80-n">0,1 mA</span><span class="c80-l">Akım ölçüm<br />çözünürlüğü</span></div>
+          <div class="reveal" style="--d:.16s"><span class="c80-n">2</span><span class="c80-l">Doluluk tespit yöntemi:<br />Bluetooth + akım eğrisi</span></div>
+        </div>
+
+        <div class="specs">
+          <div class="spec reveal"><span class="spec-k">Nasıl çalışır</span><p>USB adaptör ile telefon arasına takılır. INA219 ile akım ve gerilimi ölçer; pil hedefe ulaşınca telefonun GND hattındaki IRLZ34N MOSFET'i kapatarak şarjı keser.</p></div>
+          <div class="spec reveal" style="--d:.08s"><span class="spec-k">Akıllı tespit</span><p>Android uygulaması pilin gerçek yüzdesini HC-05 ile gönderir. Bağlantı yoksa CC/CV şarj eğrisindeki akım düşüşünden doluluk tahmin edilir.</p></div>
+          <div class="spec reveal" style="--d:.16s"><span class="spec-k">Uçtan uca üretim</span><p>Breadboard prototipi, tek yüzlü PCB tasarımı ve ütü yöntemiyle üretimi, 3B yazıcıda basılan kutu, OLED arayüz ve aşırı akım/gerilim korumaları.</p></div>
+        </div>
+
+        <div class="gallery">
+          <figure class="reveal"><img src="assets/charge80-cihaz.jpg" alt="Charge80 cihazının bitmiş hali" loading="lazy" width="720" height="960" /><figcaption>Bitmiş cihaz</figcaption></figure>
+          <figure class="reveal" style="--d:.08s"><img src="assets/charge80-ic.jpg" alt="Charge80 kutusunun içi: STM32, INA219 ve PCB" loading="lazy" width="720" height="960" /><figcaption>Kutunun içi: STM32, INA219, PCB</figcaption></figure>
+          <figure class="reveal pcb" style="--d:.16s"><img src="assets/charge80-pcb.jpg" alt="Charge80 PCB yerleşim çizimi" loading="lazy" width="800" height="818" /><figcaption>Tek yüzlü PCB yerleşimi</figcaption></figure>
+        </div>
+
+        <div class="flow reveal" aria-label="Çalışma akışı">
+          <span>USB adaptör</span><i></i><span>INA219 ölçüm</span><i></i><span>STM32F407 karar</span><i></i><span>MOSFET anahtar</span><i></i><span>Telefon</span>
+        </div>
+
+        <div class="product-links reveal">
+          <a href="https://github.com/EminTastemir/akilli-sarj-kesici" target="_blank" rel="noopener" class="btn btn-light">GitHub'da incele</a>
+          <span class="meta">STM32 · C · INA219 · HC-05 · SSD1306 OLED · MIT App Inventor · 3B baskı · Açık kaynak (MIT)</span>
+        </div>
+
+        <!-- ROBOAYNA -->
+        <div class="next-project">
+        <p class="label reveal">Öne çıkan proje · Yapay Zeka</p>
         <h2 class="reveal big">RoboAyna.</h2>
         <p class="lead reveal">Yapay zeka destekli akıllı ayna. Sesinle konuş, ayna cevap versin.</p>
         <div class="product reveal-scale">
@@ -121,6 +158,7 @@
           <a href="https://github.com/EminTastemir/roboayna" target="_blank" rel="noopener" class="btn btn-light">GitHub'da incele</a>
           <a href="https://instagram.com/robozenteam" target="_blank" rel="noopener" class="text-link light">Robozen Team <span>›</span></a>
           <span class="meta">Şubat – Mayıs 2025 · Takım projesi</span>
+        </div>
         </div>
 
         <div class="more">
